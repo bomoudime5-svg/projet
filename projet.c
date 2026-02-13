@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-main(){
+int main(){
 int n ,x ,somme=0,cpt=0;
 float moy
 do{
